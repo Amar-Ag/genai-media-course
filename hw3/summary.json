@@ -1,0 +1,22 @@
+{
+  "records": 200,
+  "completed_records": 200,
+  "outcome": "queue_completed",
+  "job_ids": [
+    "aijob-e00pshgvzbt956jbg7",
+    "aijob-e00tvneggrqsp4fzmy",
+    "aijob-e00dw66bfhgws8rw2k",
+    "aijob-e00nxrf7xchrge87pe",
+    "aijob-e00wh9kpppbc5pa1gy",
+    "aijob-e00a61n9cpdxgg3jj3",
+    "aijob-e00entgna0eqmn9dqg"
+  ],
+  "peak_parallel_jobs": 2,
+  "actual_wall_min": 27.8,
+  "total_cost_usd": 1.57,
+  "accepted_illustrations": 140,
+  "reviewed_illustrations": 200,
+  "completed_before_interruption": 174,
+  "generated_on_resume": 26,
+  "regenerated_count": 0
+}

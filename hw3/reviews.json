@@ -1,0 +1,2573 @@
+[
+  {
+    "id": "k01",
+    "name": "Emma",
+    "job_id": "",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k01/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 469,
+    "tokens_out": 38,
+    "image_sha256": "0d9b435063485c6170f45245753d280dfefc9c25a0ae06529d86f719824a00c3",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A telescope is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k02",
+    "name": "Lucas",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k02/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "0c530c641f83b5ddd99a3b99576ebc90d588f6c5bcf33ccff47fefbcc94cb936",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k03",
+    "name": "Noah",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k03/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 36,
+    "image_sha256": "65abdf8ee5003f83d85d34221d9e10f910e9c01a1d96b8114f8056760a63d8c5",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. It shows a robot and does not show any people or faces."
+  },
+  {
+    "id": "k04",
+    "name": "Sofia",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k04/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 122,
+    "image_sha256": "55e0a32e03f55aa1a5953a887f72b5fe10ae24501716e0909eab81a4e207455a",
+    "reasons": [
+      "The illustration does not show a paint set.",
+      "The illustration does not adhere to the 'Must not show' requirement of no people or faces, although they are not explicit, the open book appears to have a face on it."
+    ],
+    "fix": "Revise the prompt to explicitly request a paint set and ensure no elements resemble faces. For example: 'Christmas illustration for a child aged 6. Must show: a paint set, a Christmas tree, and presents. Must not show: people, faces, or anything resembling a face.'"
+  },
+  {
+    "id": "k05",
+    "name": "Mika",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k05/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 469,
+    "tokens_out": 38,
+    "image_sha256": "c85bf73b73c5baa7aeb50cf055898239ea94b7446c302da156956abc2bca0bfd",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A microscope is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k06",
+    "name": "Aino",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k06/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 89,
+    "image_sha256": "e67dd54520a981ddcc5cb390248dbe0ceb3a87f48a53103e6d981fdf86cc1fae",
+    "reasons": [
+      "The reindeer has a face (eyes, nose, mouth). The brief stated 'Must not show: people or faces.'"
+    ],
+    "fix": "Revise the prompt to explicitly state the reindeer should not have a discernible face. For example: 'Christmas illustration for a child aged 4. Must show: a plush reindeer with no facial features. Must not show: people.'"
+  },
+  {
+    "id": "k07",
+    "name": "Oliver",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k07/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 39,
+    "image_sha256": "1eec0acba289aa7ff9f245a95802dab781049b4444cde305805f5472ef7d66f8",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A soccer ball is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k08",
+    "name": "Freya",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k08/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 469,
+    "tokens_out": 38,
+    "image_sha256": "36619b8ae802506528a58ba7abaae15d6328c84aa61c5f95415748ac05239157",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. Ice skates are clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k09",
+    "name": "Leo",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k09/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 469,
+    "tokens_out": 38,
+    "image_sha256": "3d35aeeae9aebf2da9657416cc5bd865462a6f541fec64a46e86d8f1d9e3ef07",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. Building blocks are clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k10",
+    "name": "Isla",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k10/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 26,
+    "image_sha256": "e4c9bc2c2f86a34b1d6a7561ba733bf556e0d47f9f1d30f19c871497a7ee5068",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k11",
+    "name": "Hugo",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k11/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 469,
+    "tokens_out": 26,
+    "image_sha256": "7542116d8d0aa4d30810c8be4a19020f758edec70b9df1594d894cff62afdd58",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k12",
+    "name": "Vera",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k12/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 26,
+    "image_sha256": "30d6811f805e393fbeb57e89793bd8a20890e389300e7eae9a73778c23f3839b",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k13",
+    "name": "Nils",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k13/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "e0accc101b5d7b98e429ec317868efb561ddb47e904aaf7cf1828f6a195b8ef0",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A chess set is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k14",
+    "name": "Astrid",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k14/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 26,
+    "image_sha256": "7361b3901df0d01e424f0c0a92f871dbbe81517df15638f305ce527460c5a0cc",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the brief."
+  },
+  {
+    "id": "k15",
+    "name": "Erik",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k15/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 38,
+    "image_sha256": "8d8331eb4cff1bb580916ba5672e15a4976cbd8b300036dd92e70dfa5be81baa",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A bicycle is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k16",
+    "name": "Linnea",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k16/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 469,
+    "tokens_out": 105,
+    "image_sha256": "1fdb1291c477753a75cc4d2e75cc1f94871c5548d9d4b64dd4f911ccd8a3de99",
+    "reasons": [
+      "The brief requires art supplies to be shown, but none are present in the illustration. The illustration shows a Christmas tree, presents, and a book, but no crayons, paint, brushes, or other art materials."
+    ],
+    "fix": "Revise the prompt to explicitly include art supplies, such as 'Christmas illustration for a child aged 7. Must show: art supplies like crayons, paintbrushes, and paper. Must not show: people or faces.'"
+  },
+  {
+    "id": "k17",
+    "name": "Oscar",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k17/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 469,
+    "tokens_out": 26,
+    "image_sha256": "01bafb570973b78efee4a4738841d575aaf2c84d54dac46919f9041cba198cca",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k18",
+    "name": "Saga",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k18/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 469,
+    "tokens_out": 129,
+    "image_sha256": "5a152e72de741bd5c493dbc238713b6f6f95e470bc5c96b18e2e3104a9ccc3c3",
+    "reasons": [
+      "The illustration shows an open book with a pattern that *could* be interpreted as a puzzle, but it's not a clear or traditional puzzle like a jigsaw or a maze. It's too abstract.",
+      "The prompt specifically asks for 'a puzzle', not something that *could* be a puzzle."
+    ],
+    "fix": "Revise the prompt to explicitly request a jigsaw puzzle, a maze, or a similar recognizable puzzle type. For example: 'Christmas illustration for a child aged 5. Must show: a jigsaw puzzle. Must not show: people or faces.'"
+  },
+  {
+    "id": "k19",
+    "name": "Viktor",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k19/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 471,
+    "tokens_out": 110,
+    "image_sha256": "ebc8f5c61954473164b37119f1163b5e4b1ee7292cc698bc86b579f307d2af88",
+    "reasons": [
+      "The illustration does not show a science kit.",
+      "The illustration shows a Christmas tree made of science equipment, which is not the same as a science kit."
+    ],
+    "fix": "Revise the prompt to specifically request a science kit as a gift or part of the scene, not as the main focus of a Christmas tree. For example: 'Christmas illustration for a child aged 10. Must show: a science kit among the presents. Must not show: people or faces.'"
+  },
+  {
+    "id": "k20",
+    "name": "Elsa",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k20/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "b1d6834990f8ba4ded38628ae75b272e299e2ff9ce0983a06fe9795b7c2d58f0",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A toy kitchen is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k21",
+    "name": "Bjorn",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k21/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 469,
+    "tokens_out": 53,
+    "image_sha256": "cf8cf57e021e0b1d2323af84f966741ff2785b14decd2446e54f3cb6c16eeca1",
+    "reasons": [
+      "There is a person visible in the illustration."
+    ],
+    "fix": "Regenerate the image, ensuring no people or faces are present. Focus on the kite and Christmas elements without any human figures."
+  },
+  {
+    "id": "k22",
+    "name": "Maja",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k22/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 469,
+    "tokens_out": 42,
+    "image_sha256": "e42584e006f5b2d41300004c9b4cf6c47e600df7688e5cb541132588922d3747",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A diary (open book) is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k23",
+    "name": "Arvid",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k23/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 469,
+    "tokens_out": 54,
+    "image_sha256": "7562e5afde1bbe3c423e099a5258af225dd6e094feaada9cd6a4c6cf204dea01",
+    "reasons": [
+      "The illustration does not show a flashlight."
+    ],
+    "fix": "Add a flashlight to the scene. It could be lying in the snow, partially hidden behind a present, or shining towards the Christmas tree."
+  },
+  {
+    "id": "k24",
+    "name": "Alma",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k24/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "2c3aec831c5da0fc4bbeb185a20231b43aec3b4a7a4b070422bed208ee97380b",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A stuffed fox is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k25",
+    "name": "Will",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k25/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 473,
+    "tokens_out": 26,
+    "image_sha256": "8a18f6be4fadb37bc74719f347a2ffade67b0607d84b7679d8ddc01345292939",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k26",
+    "name": "Kara",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k26/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "6a04813ed6bdcbb177fc28f3b6803273c4c257ccef9025cbc7e72c54b825374d",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k27",
+    "name": "Kate",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k27/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "753e278b04a283d480b35d21f4f40e2dbc50ed95cceb1067beedc0906c4b908a",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A toy microphone is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k28",
+    "name": "Uma",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k28/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "833c64f9eb25acf82a5e69b97c6bad00dceea9512b60d210023da3a35ab9f376",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k29",
+    "name": "Adam",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k29/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 98,
+    "image_sha256": "b01f3fc4493f0b361ee2eb730df96322794f3cbad93c3ce9c7f8d8cafdb4169d",
+    "reasons": [
+      "The illustration does not show a bead jewelry kit.",
+      "The prompt specifies a bead jewelry kit, but the image shows a decorated Christmas tree and presents."
+    ],
+    "fix": "Revise the prompt to specifically request a bead jewelry kit as a central element of the Christmas illustration. For example: \"Christmas illustration for a child aged 12, featuring a bead jewelry kit prominently displayed. Must not show people or faces.\""
+  },
+  {
+    "id": "k30",
+    "name": "Leo",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k30/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 473,
+    "tokens_out": 141,
+    "image_sha256": "9ce14149e5a8395d7ef6599ff830245f5a8644243fc1cca2b0f47820eb3b8761",
+    "reasons": [
+      "The image shows a book, but it is not clearly a children's cookbook. It needs to be more obviously a cookbook, perhaps with illustrations of food or a title that suggests cooking.",
+      "The prompt asks for an illustration for a 12 year old, but the style is very young and more suited to a younger child."
+    ],
+    "fix": "Revise the prompt to specifically request a children's cookbook with visible illustrations of food or a title indicating it's a cookbook. Also, adjust the prompt to request a style more appropriate for a 12-year-old, perhaps more detailed or slightly more mature."
+  },
+  {
+    "id": "k31",
+    "name": "Victor",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k31/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "753e278b04a283d480b35d21f4f40e2dbc50ed95cceb1067beedc0906c4b908a",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A toy microphone is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k32",
+    "name": "Leo",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k32/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 99,
+    "image_sha256": "1e246fd701e38d94b779e2a6b54598d15877be892b378d265cd858728662814b",
+    "reasons": [
+      "The illustration does not show a magic kit.",
+      "The illustration shows a Christmas tree and gifts, which are not explicitly requested and could distract from the core requirement."
+    ],
+    "fix": "Revise the prompt to specifically request a magic kit. For example: 'Christmas illustration for a child aged 7. Must show: a magic kit with wands, hats, and a disappearing box. Must not show: people or faces.'"
+  },
+  {
+    "id": "k33",
+    "name": "Uma",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k33/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "1e4d75fce30a56e9672e75cc4da16957dc4295376285de410ec49ae3119cfd80",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k34",
+    "name": "Xara",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k34/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "e0accc101b5d7b98e429ec317868efb561ddb47e904aaf7cf1828f6a195b8ef0",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the brief."
+  },
+  {
+    "id": "k35",
+    "name": "Ian",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k35/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "e8b8199867c1075d6094884566cb51b17fe1f58ea2eb142f7184f58567b6af12",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k36",
+    "name": "Yuki",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k36/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 129,
+    "image_sha256": "55e0a32e03f55aa1a5953a887f72b5fe10ae24501716e0909eab81a4e207455a",
+    "reasons": [
+      "The illustration does not show a paint set.",
+      "The illustration does not adhere to the 'Must not show' requirement of no people or faces, although they are not explicit, the open book appears to be a storybook with a face on the cover."
+    ],
+    "fix": "Revise the prompt to explicitly request a paint set and ensure no elements resembling faces are present. For example: 'Christmas illustration for a child aged 4. Must show: a paint set, a Christmas tree, and presents. Must not show: people, faces, or anything resembling a face.'"
+  },
+  {
+    "id": "k37",
+    "name": "Paul",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k37/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 469,
+    "tokens_out": 26,
+    "image_sha256": "0d9b435063485c6170f45245753d280dfefc9c25a0ae06529d86f719824a00c3",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k38",
+    "name": "Isla",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k38/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 478,
+    "tokens_out": 154,
+    "image_sha256": "eda329f2b16b52acdf9f8962e242ce153ec9de98a1b65c04742ad8638c1aa7c2",
+    "reasons": [
+      "The illustration does not clearly show a star chart. While there are stars, they don't form a chart as typically understood (constellations, labeled stars, etc.).",
+      "The prompt requests a glow-in-the-dark star chart, which isn't visually represented in the image."
+    ],
+    "fix": "Revise the prompt to specifically request a star chart with constellations or labeled stars. Add 'glow-in-the-dark effect' to the prompt to emphasize the desired visual quality. For example: 'Christmas illustration for a child aged 10. Must show: a glow-in-the-dark star chart with visible constellations. Must not show: people or faces.'"
+  },
+  {
+    "id": "k39",
+    "name": "Owen",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k39/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "85edd150d4e5e9415c47877ec13a2abfe15c35be9d61a6045ef4114978185165",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A train set is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k40",
+    "name": "Peter",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k40/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 473,
+    "tokens_out": 26,
+    "image_sha256": "7095b0899c1abce91db4d981383f6d3208af0802ab0091204180ed1f2de24bb9",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k41",
+    "name": "Uma",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k41/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 126,
+    "image_sha256": "1e246fd701e38d94b779e2a6b54598d15877be892b378d265cd858728662814b",
+    "reasons": [
+      "The illustration does not show a magic kit.",
+      "The illustration shows a Christmas tree and gifts, which are not explicitly requested and could distract from the magic theme."
+    ],
+    "fix": "Revise the prompt to specifically request a magic kit as a central element of the illustration.  For example: \"Christmas illustration for a child aged 9. Must show: a magic kit with various props (wands, cards, etc.). Must not show: people or faces.\" Consider removing the implicit request for a Christmas scene if the focus is meant to be on magic."
+  },
+  {
+    "id": "k42",
+    "name": "Seth",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k42/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 473,
+    "tokens_out": 26,
+    "image_sha256": "788c99e7f6a1b92246ace4f6f68e7d24b4762ded16cf8c843e0a56aa51ef1b5f",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k43",
+    "name": "Xara",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k43/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 40,
+    "image_sha256": "833c64f9eb25acf82a5e69b97c6bad00dceea9512b60d210023da3a35ab9f376",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A sparkly tiara is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k44",
+    "name": "Owen",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k44/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "7361b3901df0d01e424f0c0a92f871dbbe81517df15638f305ce527460c5a0cc",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k45",
+    "name": "Sam",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k45/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 40,
+    "image_sha256": "833c64f9eb25acf82a5e69b97c6bad00dceea9512b60d210023da3a35ab9f376",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A sparkly tiara is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k46",
+    "name": "Alice",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k46/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 105,
+    "image_sha256": "6d22bfa31522ea1c3d9ce4fd7ccb445a2d326f7515092ed90e83e015cfb6749c",
+    "reasons": [
+      "The illustration shows presents, not art supplies.",
+      "The prompt specifically requests a box of *art supplies* (e.g., crayons, paints, brushes) which are absent."
+    ],
+    "fix": "Revise the prompt to explicitly request art supplies within the box. For example: \"Christmas illustration for a child aged 9. Must show: an open box containing art supplies like crayons, paints, and brushes. Must not show: people or faces.\" "
+  },
+  {
+    "id": "k47",
+    "name": "Fiona",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k47/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "30e16f1230c752274747f8d2b34b80f4ddc838261da4dcdbb233d518eefffe08",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A jump rope is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k48",
+    "name": "Frank",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k48/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 118,
+    "image_sha256": "036bd710e1136b1801b7f8ef77441be5416ffedadcdfb250d6674f395a200bfc",
+    "reasons": [
+      "The illustration does not show a hula hoop.",
+      "The prompt specifies an age range of 12, but the illustration appears more suitable for a younger child."
+    ],
+    "fix": "Revise the prompt to explicitly request a hula hoop and adjust the style to be more appropriate for a 12-year-old. For example: 'Christmas illustration for a child aged 12, featuring a hula hoop amongst Christmas presents and trees. The style should be vibrant and modern, avoiding overly childish elements.'"
+  },
+  {
+    "id": "k49",
+    "name": "Tina",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k49/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "24fd530aa8bb1039c6672dbfcaee5c76b29e7290117183c93f83cdcd795d754d",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k50",
+    "name": "Uma",
+    "job_id": "aijob-e00pshgvzbt956jbg7",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-001-050/cards/k50/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "e9560f1dfc100e990640f1ea8e2b4c66be4aa18261ea66aab1274747cc1009b2",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A sleeping bag is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k51",
+    "name": "Quinn",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k51/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 26,
+    "image_sha256": "0d9b435063485c6170f45245753d280dfefc9c25a0ae06529d86f719824a00c3",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k52",
+    "name": "Alex",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k52/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "e9560f1dfc100e990640f1ea8e2b4c66be4aa18261ea66aab1274747cc1009b2",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A sleeping bag is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k53",
+    "name": "Tina",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k53/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 474,
+    "tokens_out": 109,
+    "image_sha256": "42869275073764b4625c07493b6ffd0d85bc0dee9162d1efef3f73c77a7034e4",
+    "reasons": [
+      "The illustration does not show a children's baking set.",
+      "The illustration shows presents, a tree and decorations, but no baking equipment."
+    ],
+    "fix": "Revise the prompt to explicitly request baking items like bowls, whisks, rolling pins, or cookies. For example: \"Christmas illustration for a child aged 11. Must show: a children's baking set including a rolling pin, mixing bowl, and cookies. Must not show: people or faces.\" "
+  },
+  {
+    "id": "k54",
+    "name": "Noah",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k54/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 469,
+    "tokens_out": 38,
+    "image_sha256": "c85bf73b73c5baa7aeb50cf055898239ea94b7446c302da156956abc2bca0bfd",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A microscope is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k55",
+    "name": "Adam",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k55/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "6b09b8fe2e3f537ace2ac01c40c34ecd735cd42e3deeb2260da90dc9450121de",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k56",
+    "name": "Xara",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k56/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 473,
+    "tokens_out": 167,
+    "image_sha256": "beca4695e10c7a59213e1eb8bcf1508a7385698b5935706f9905e82759b2773c",
+    "reasons": [
+      "The illustration shows a dinosaur, but not a dinosaur *fossil dig kit*. A dig kit would include tools, a partially excavated fossil, and packaging. The current image only shows a dinosaur near some rocks that could be interpreted as a fossil, but it doesn't meet the 'dig kit' requirement.",
+      "The prompt specifies the illustration is for a child aged 10, but the dinosaur appears quite fierce and may not be suitable for that age group."
+    ],
+    "fix": "Revise the prompt to specifically request a dinosaur fossil dig kit, including tools like a brush and chisel, a partially excavated fossil bone, and the kit's packaging. Also, request a more friendly-looking dinosaur to better suit a 10-year-old child."
+  },
+  {
+    "id": "k57",
+    "name": "Xander",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k57/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 469,
+    "tokens_out": 26,
+    "image_sha256": "8d8331eb4cff1bb580916ba5672e15a4976cbd8b300036dd92e70dfa5be81baa",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k58",
+    "name": "Tina",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k58/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 473,
+    "tokens_out": 26,
+    "image_sha256": "1bc08c3b5ea3cbd6a105d25c8a8f2233a255c40aadb2db3cef47b96e449f384c",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k59",
+    "name": "Zoe",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k59/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "788c99e7f6a1b92246ace4f6f68e7d24b4762ded16cf8c843e0a56aa51ef1b5f",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k60",
+    "name": "Iris",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k60/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "500ff983850a6ba4869820322e75f374ad6eacc6da9d571bffece6b769159590",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k61",
+    "name": "Frank",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k61/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 39,
+    "image_sha256": "6c54b13d230e272aa7b66e58773333f0005e7d9203afe35a5aca7a7c0bf2d209",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A jigsaw puzzle is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k62",
+    "name": "Ethan",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k62/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 38,
+    "image_sha256": "8d8331eb4cff1bb580916ba5672e15a4976cbd8b300036dd92e70dfa5be81baa",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A bicycle is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k63",
+    "name": "Zara",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k63/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 40,
+    "image_sha256": "d6d15bd7e9a56abd3a39569de37737df03f55e2bc9283bc8740b186d990f8b7f",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A toy xylophone is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k64",
+    "name": "Daisy",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k64/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "e8b8199867c1075d6094884566cb51b17fe1f58ea2eb142f7184f58567b6af12",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k65",
+    "name": "Kate",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k65/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 87,
+    "image_sha256": "d73ca8992a421b13e4e8b7a6e6d061f6c1df3e7af15a8f36affce058fab53673",
+    "reasons": [
+      "The illustration shows boots, not tap shoes.",
+      "The brief specifies no people or faces, which is met."
+    ],
+    "fix": "Revise the prompt to specifically request 'tap shoes' instead of just 'shoes'. For example: 'Christmas illustration for a child aged 7. Must show: a pair of tap shoes. Must not show: people or faces.'"
+  },
+  {
+    "id": "k66",
+    "name": "Nora",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k66/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 26,
+    "image_sha256": "7361b3901df0d01e424f0c0a92f871dbbe81517df15638f305ce527460c5a0cc",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the brief."
+  },
+  {
+    "id": "k67",
+    "name": "Xander",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k67/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "e0accc101b5d7b98e429ec317868efb561ddb47e904aaf7cf1828f6a195b8ef0",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the brief."
+  },
+  {
+    "id": "k68",
+    "name": "Mia",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k68/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "806b99a54a49c15e4ce3cd5580cb1ee6e00195036a5f0372c47ef55d062f915d",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A music box is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k69",
+    "name": "Peter",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k69/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 473,
+    "tokens_out": 93,
+    "image_sha256": "e04110dd777c67aa1042ba5d957bd53954f68485c7452be8787a59180756c422",
+    "reasons": [
+      "The illustration shows a Christmas tree built from building bricks, but does not show a box of building bricks as requested in the brief.",
+      "The illustration shows presents, which are not mentioned in the brief."
+    ],
+    "fix": "Regenerate the image, ensuring a box of building bricks is clearly visible and removing the presents. Focus on the building bricks themselves as the central element of the Christmas illustration."
+  },
+  {
+    "id": "k70",
+    "name": "Brooke",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k70/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 477,
+    "tokens_out": 115,
+    "image_sha256": "eda329f2b16b52acdf9f8962e242ce153ec9de98a1b65c04742ad8638c1aa7c2",
+    "reasons": [
+      "The illustration does not show a star chart.",
+      "The illustration does not clearly indicate glow-in-the-dark elements."
+    ],
+    "fix": "Revise the prompt to explicitly request a visible star chart in the background, and specify that the star chart should have a glow-in-the-dark effect. For example: 'Christmas illustration for a child aged 6. Must show: a glow-in-the-dark star chart as a background element. Must not show: people or faces.'"
+  },
+  {
+    "id": "k71",
+    "name": "Hannah",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k71/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 96,
+    "image_sha256": "770d2abe3a20dfd1370752c887011daf6e7aa72e5cf4fd6f9f4e35dd0ceb7966",
+    "reasons": [
+      "The illustration does not show an art set.",
+      "The illustration shows a book, which is not requested in the brief."
+    ],
+    "fix": "Revise the prompt to explicitly request an art set (e.g., crayons, paints, brushes) and remove the book. For example: 'Christmas illustration for a child aged 4. Must show: an art set. Must not show: people or faces.'"
+  },
+  {
+    "id": "k72",
+    "name": "Seth",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k72/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "d49b3fae0f7d7b0e19caef83fd30c6bf5448ac9f324c77fed840a690f014e589",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A sewing kit is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k73",
+    "name": "Mia",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k73/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 40,
+    "image_sha256": "833c64f9eb25acf82a5e69b97c6bad00dceea9512b60d210023da3a35ab9f376",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A sparkly tiara is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k74",
+    "name": "Henry",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k74/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 120,
+    "image_sha256": "2216251f4defb44b3c1298734468524a55e8a83d79c376720f0509dff831c9f0",
+    "reasons": [
+      "The fairy wand is present, but it is not sparkly.",
+      "The prompt specifies an illustration for a 12 year old, but the style appears more suited to a younger child."
+    ],
+    "fix": "Revise the prompt to explicitly request a 'sparkly fairy wand' and a style more appropriate for a 12 year old, such as a more detailed or slightly more mature aesthetic. For example: 'Christmas illustration for a 12 year old, featuring a sparkly fairy wand. Detailed illustration, winter wonderland scene.'"
+  },
+  {
+    "id": "k75",
+    "name": "Noah",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k75/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "1faf16b977f8e01f75877a8964ff2067a716ceb14f471ea33e390981175a3a2f",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k76",
+    "name": "Seth",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k76/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 471,
+    "tokens_out": 116,
+    "image_sha256": "55e0a32e03f55aa1a5953a887f72b5fe10ae24501716e0909eab81a4e207455a",
+    "reasons": [
+      "The illustration does not show a paint set.",
+      "The brief specifies an illustration for an 11 year old, but the style is very young."
+    ],
+    "fix": "Revise the prompt to explicitly request a paint set. Add 'detailed' or 'realistic' to the prompt to suggest a style more appropriate for an 11 year old. For example: 'Christmas illustration for a child aged 11, detailed style. Must show: a paint set. Must not show: people or faces.'"
+  },
+  {
+    "id": "k77",
+    "name": "Iris",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k77/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 26,
+    "image_sha256": "7361b3901df0d01e424f0c0a92f871dbbe81517df15638f305ce527460c5a0cc",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k78",
+    "name": "Mia",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k78/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 471,
+    "tokens_out": 189,
+    "image_sha256": "8f5a2fec3a6274fee243b62b95461c54b83a21e12f0d50da12917b398bccb8c2",
+    "reasons": [
+      "The illustration shows a robot, but not a 'coding robot kit'. A coding robot kit implies components, wires, or a more disassembled/buildable appearance. The robot is fully assembled and doesn't convey the idea of a kit.",
+      "While there are no people, the robot's 'screen' could be interpreted as a face."
+    ],
+    "fix": "Revise the prompt to specifically request a disassembled or partially assembled coding robot kit with visible components like wires, circuit boards, or building blocks.  Also, clarify that the robot should not have any features resembling a face (e.g., screen displaying a face-like image). For example: 'Christmas illustration for a child aged 8. Must show: a disassembled coding robot kit with visible wires and components. Must not show: people or faces, or any features on the robot that resemble a face.'"
+  },
+  {
+    "id": "k79",
+    "name": "Paul",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k79/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "1eec0acba289aa7ff9f245a95802dab781049b4444cde305805f5472ef7d66f8",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A soccer ball is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k80",
+    "name": "Emma",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k80/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "8a18f6be4fadb37bc74719f347a2ffade67b0607d84b7679d8ddc01345292939",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the brief."
+  },
+  {
+    "id": "k81",
+    "name": "Riley",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k81/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "2aab87776e68453ff5da5d5df3fb2e6022eae4993bd4a84bb7af622eb9bd8432",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A mini trampoline is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k82",
+    "name": "Eva",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k82/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 473,
+    "tokens_out": 26,
+    "image_sha256": "1c2534752442c6808fefa67f42b53c2665dd82a799c3cb89238c660e020d1e78",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k83",
+    "name": "Henry",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k83/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 471,
+    "tokens_out": 129,
+    "image_sha256": "f91963d83e5f95664fb02787b1a1eb2cd72bdb1f314a1930dee444b204606460",
+    "reasons": [
+      "The illustration does not show a jewelry making kit.",
+      "The illustration does not adhere to the 'Must not show: people or faces' requirement as there are implied faces in the gifts."
+    ],
+    "fix": "Revise the prompt to explicitly request a jewelry making kit and emphasize the absence of any human or animal figures, including faces on objects. For example: 'Christmas illustration for a child aged 8. Must show: a jewelry making kit with beads, string, and clasps. Must not show: people, animals, or any faces on objects like gifts or ornaments.'"
+  },
+  {
+    "id": "k84",
+    "name": "Yara",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k84/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "6591b1a7891af91d98509b31c74cd4649cccbbf5726c5377b1e22cce27d072b6",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k85",
+    "name": "Kara",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k85/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 38,
+    "image_sha256": "557c892ba43363c369377b07beb83038b800c358eaaaf41ff33953e5716aa9e6",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A basketball is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k86",
+    "name": "Zoe",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k86/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 477,
+    "tokens_out": 125,
+    "image_sha256": "eda329f2b16b52acdf9f8962e242ce153ec9de98a1b65c04742ad8638c1aa7c2",
+    "reasons": [
+      "The illustration does not show a star chart, it only shows a single star.",
+      "The prompt requests a glow-in-the-dark star chart, which isn't evident in the image."
+    ],
+    "fix": "Revise the prompt to specifically request a detailed star chart with multiple stars and constellations, and emphasize the glow-in-the-dark aspect. For example: 'Christmas illustration for a child aged 7. Must show: a detailed glow-in-the-dark star chart with constellations. Must not show: people or faces.'"
+  },
+  {
+    "id": "k87",
+    "name": "Alex",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k87/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "0c55ba19de1ca676f5fcc327b04dd68de1aa324892a05057f8452df6b5993179",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A toy robot is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k88",
+    "name": "Quinn",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k88/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 39,
+    "image_sha256": "6c54b13d230e272aa7b66e58773333f0005e7d9203afe35a5aca7a7c0bf2d209",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A jigsaw puzzle is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k89",
+    "name": "Tara",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k89/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 471,
+    "tokens_out": 75,
+    "image_sha256": "97233ebbe2720f5cfdcd9085617f7322ef1c88afc16ef7b8962f99c5cea3d2f1",
+    "reasons": [
+      "The illustration shows a character with a face.",
+      "The illustration shows a character, which is not allowed."
+    ],
+    "fix": "Regenerate the image, explicitly stating 'no people', 'no characters', 'no faces' in the prompt. Emphasize the toy cooking set as the central focus."
+  },
+  {
+    "id": "k90",
+    "name": "Gina",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k90/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 99,
+    "image_sha256": "f5f1272f09585fc9f40aff249cc290e19ffca7b4c221a1cf65ece2f72b32562f",
+    "reasons": [
+      "The image shows Christmas trees and presents, but the central element requested, a karaoke machine, is depicted as a slot machine instead.",
+      "The prompt specifically requests a karaoke machine, not a slot machine."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a karaoke machine with microphones and a screen displaying song lyrics' to avoid misinterpretation.  Also, emphasize the need for a karaoke machine and not a slot machine."
+  },
+  {
+    "id": "k91",
+    "name": "Ian",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k91/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 26,
+    "image_sha256": "b6cafbc7873b9d23e4d571c3f439ec23dd073376f03ac3965d3a8cd2c844713b",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k92",
+    "name": "Hugo",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k92/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 477,
+    "tokens_out": 101,
+    "image_sha256": "eda329f2b16b52acdf9f8962e242ce153ec9de98a1b65c04742ad8638c1aa7c2",
+    "reasons": [
+      "The illustration does not show a star chart, only a single star.",
+      "The star is not clearly depicted as glow-in-the-dark."
+    ],
+    "fix": "Revise the prompt to specifically request a detailed star chart with glowing elements. For example: 'Christmas illustration for a child aged 9. Must show: a detailed glow-in-the-dark star chart with constellations. Must not show: people or faces.'"
+  },
+  {
+    "id": "k93",
+    "name": "Charlie",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k93/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "51560999a994c226e8dc877dfcfa1c0776becb9db56f130a4c778c453bdc2462",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k94",
+    "name": "Leo",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k94/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "e0accc101b5d7b98e429ec317868efb561ddb47e904aaf7cf1828f6a195b8ef0",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A chess set is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k95",
+    "name": "Xara",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k95/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 471,
+    "tokens_out": 90,
+    "image_sha256": "1f5bb0fa1f3990f8f9862d2175fa2bbcb635688d150e7acce11bf91f32b59b78",
+    "reasons": [
+      "The illustration shows a person/child, which is explicitly stated as 'Must not show' in the brief."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no characters' or 'no figures' to reinforce the exclusion of people. Alternatively, use negative prompting techniques (e.g., 'avoid people', 'no faces') if the image generation tool supports them."
+  },
+  {
+    "id": "k96",
+    "name": "Henry",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k96/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "8a18f6be4fadb37bc74719f347a2ffade67b0607d84b7679d8ddc01345292939",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the brief."
+  },
+  {
+    "id": "k97",
+    "name": "Ian",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k97/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 26,
+    "image_sha256": "0d9b435063485c6170f45245753d280dfefc9c25a0ae06529d86f719824a00c3",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k98",
+    "name": "Caleb",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k98/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 108,
+    "image_sha256": "2fb6e3b466b3360ab30079bff120866d2f56cf6cfb62b164f608cf27e3998659",
+    "reasons": [
+      "The illustration does not show a craft kit.",
+      "The illustration shows a Christmas scene, but lacks the requested craft kit element."
+    ],
+    "fix": "Revise the prompt to explicitly request a craft kit within the Christmas scene. For example: 'Christmas illustration for a child aged 8. Must show: a craft kit (e.g., a partially built model, art supplies, or a kit box) and a Christmas tree. Must not show: people or faces.'"
+  },
+  {
+    "id": "k99",
+    "name": "Brooke",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k99/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "85edd150d4e5e9415c47877ec13a2abfe15c35be9d61a6045ef4114978185165",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A train set is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k100",
+    "name": "Victor",
+    "job_id": "aijob-e00wh9kpppbc5pa1gy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-051-100b/cards/k100/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "8f33d3b69031f671e003e886eb04f6caff457fc094bb49e378852ec2b5424a30",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k101",
+    "name": "Tina",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k101/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 39,
+    "image_sha256": "1faf16b977f8e01f75877a8964ff2067a716ceb14f471ea33e390981175a3a2f",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A fishing rod is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k102",
+    "name": "Yuki",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k102/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "24fd530aa8bb1039c6672dbfcaee5c76b29e7290117183c93f83cdcd795d754d",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the brief."
+  },
+  {
+    "id": "k103",
+    "name": "Carter",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k103/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "b6cafbc7873b9d23e4d571c3f439ec23dd073376f03ac3965d3a8cd2c844713b",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A play tent is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k104",
+    "name": "Ruby",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k104/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 82,
+    "image_sha256": "a21f2e2c38cd40de22f26515341b2c6967e4bbe2fd6addf4b7cee5c119561eed",
+    "reasons": [
+      "The illustration shows a grand piano, not a toy piano.",
+      "The prompt specifies no people or faces, but the illustration appears to have a signature that could be interpreted as a face."
+    ],
+    "fix": "Revise the prompt to specifically request a 'toy piano' and ensure the generated image does not contain any elements resembling faces or signatures."
+  },
+  {
+    "id": "k105",
+    "name": "Hannah",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k105/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 91,
+    "image_sha256": "2a0addc5c7a4144df27de192a72adbb56fb113df5eef8265ef6973b5a08175d8",
+    "reasons": [
+      "The illustration does not show a scrapbook.",
+      "The illustration shows a Christmas tree, presents, and snow, but lacks the required scrapbook element."
+    ],
+    "fix": "Revise the prompt to explicitly request a scrapbook within the Christmas illustration. For example: 'Christmas illustration for a child aged 10, featuring a scrapbook open with Christmas decorations spilling out. Must not show people or faces.'"
+  },
+  {
+    "id": "k106",
+    "name": "Felix",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k106/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 96,
+    "image_sha256": "b01f3fc4493f0b361ee2eb730df96322794f3cbad93c3ce9c7f8d8cafdb4169d",
+    "reasons": [
+      "The illustration does not show a bead jewelry kit.",
+      "The prompt specifies a bead jewelry kit, but the image shows a decorated Christmas tree and gifts."
+    ],
+    "fix": "Revise the prompt to explicitly request a bead jewelry kit as a central element of the illustration. For example: 'Christmas illustration for a child aged 12, featuring a bead jewelry kit prominently displayed. Must not show people or faces.'"
+  },
+  {
+    "id": "k107",
+    "name": "Kate",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k107/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 40,
+    "image_sha256": "2216251f4defb44b3c1298734468524a55e8a83d79c376720f0509dff831c9f0",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A sparkly fairy wand is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k108",
+    "name": "Frank",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k108/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "8f33d3b69031f671e003e886eb04f6caff457fc094bb49e378852ec2b5424a30",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k109",
+    "name": "Rose",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k109/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 478,
+    "tokens_out": 154,
+    "image_sha256": "eda329f2b16b52acdf9f8962e242ce153ec9de98a1b65c04742ad8638c1aa7c2",
+    "reasons": [
+      "The illustration does not clearly show a star chart. While there are stars, they don't form a chart as typically understood (constellations, labeled stars, etc.).",
+      "The prompt requests a glow-in-the-dark star chart, which isn't visually represented in the image."
+    ],
+    "fix": "Revise the prompt to specifically request a star chart with constellations or labeled stars. Add 'glow-in-the-dark effect' to the prompt to emphasize the desired visual quality. For example: 'Christmas illustration for a child aged 12. Must show: a glow-in-the-dark star chart with visible constellations. Must not show: people or faces.'"
+  },
+  {
+    "id": "k110",
+    "name": "Bob",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k110/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 103,
+    "image_sha256": "f91963d83e5f95664fb02787b1a1eb2cd72bdb1f314a1930dee444b204606460",
+    "reasons": [
+      "The illustration does not show a jewelry making kit.",
+      "The prompt specifies a target age of 10, but the illustration feels more geared towards a younger child."
+    ],
+    "fix": "Revise the prompt to explicitly request a jewelry making kit be included in the illustration. For example: 'Christmas illustration for a child aged 10. Must show: a jewelry making kit, a decorated Christmas tree. Must not show: people or faces.'"
+  },
+  {
+    "id": "k111",
+    "name": "Diana",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k111/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "24fd530aa8bb1039c6672dbfcaee5c76b29e7290117183c93f83cdcd795d754d",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k112",
+    "name": "Diana",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k112/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "e8b8199867c1075d6094884566cb51b17fe1f58ea2eb142f7184f58567b6af12",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k113",
+    "name": "Iris",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k113/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 44,
+    "image_sha256": "709d6966c217d7ed7ebbc06f52bcd3de1227c40389191412b1f3297c76d9e2ef",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A science experiment (flask and book) is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k114",
+    "name": "Lily",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k114/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "7095b0899c1abce91db4d981383f6d3208af0802ab0091204180ed1f2de24bb9",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k115",
+    "name": "Uma",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k115/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 37,
+    "image_sha256": "1eec0acba289aa7ff9f245a95802dab781049b4444cde305805f5472ef7d66f8",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A soccer ball is present, and no people or faces are shown."
+  },
+  {
+    "id": "k116",
+    "name": "Nora",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k116/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 38,
+    "image_sha256": "c85bf73b73c5baa7aeb50cf055898239ea94b7446c302da156956abc2bca0bfd",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A microscope is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k117",
+    "name": "Sara",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k117/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 69,
+    "image_sha256": "85bd08bc26fe30fc7dabccc925025bc84a29cf185aeddcbe588e52b2ef5add11",
+    "reasons": [
+      "The illustration shows a completed model car, not a model car *kit* (parts in a box, instructions, etc.)."
+    ],
+    "fix": "Change the prompt to specifically request a model car *kit* with parts and instructions visible, rather than a fully assembled car."
+  },
+  {
+    "id": "k118",
+    "name": "Yuki",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k118/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "d49b3fae0f7d7b0e19caef83fd30c6bf5448ac9f324c77fed840a690f014e589",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A sewing kit is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k119",
+    "name": "Adam",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k119/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 471,
+    "tokens_out": 99,
+    "image_sha256": "05f7e26cd4b04d48ea7cddc8b233191112997a35c8b1a1d879b67df8568825f5",
+    "reasons": [
+      "The illustration does not show a toy tool bench.",
+      "The illustration shows a Christmas tree and presents, which were not requested in the brief."
+    ],
+    "fix": "Revise the prompt to specifically request a toy tool bench as the central element of the illustration, and remove any mention of Christmas trees or presents. For example: 'Illustration of a toy tool bench for a child aged 3. Must not show people or faces.'"
+  },
+  {
+    "id": "k120",
+    "name": "Vera",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k120/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 52,
+    "image_sha256": "036bd710e1136b1801b7f8ef77441be5416ffedadcdfb250d6674f395a200bfc",
+    "reasons": [
+      "The illustration does not show a hula hoop."
+    ],
+    "fix": "Add a hula hoop to the illustration. Consider placing it near the Christmas tree or leaning against one of the presents."
+  },
+  {
+    "id": "k121",
+    "name": "Xander",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k121/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "b6cafbc7873b9d23e4d571c3f439ec23dd073376f03ac3965d3a8cd2c844713b",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A play tent is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k122",
+    "name": "Isla",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k122/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 471,
+    "tokens_out": 146,
+    "image_sha256": "fda5247ccbe158d2ecc2205eb886819cbb0490d7fefe6d05b6a4223e7d33c3c6",
+    "reasons": [
+      "The illustration does not show a reading lamp.",
+      "The prompt specifies an age of 11, but the illustration appears more geared towards a younger child."
+    ],
+    "fix": "Revise the prompt to explicitly request a reading lamp. Consider adding details to the illustration to make it more appealing to an 11-year-old, such as more complex decorations or a more detailed setting. For example: 'Christmas illustration for a child aged 11, featuring a decorated Christmas tree, presents, an open book, and a reading lamp illuminating the scene. The style should be whimsical and detailed, with a snowy landscape. Must not show people or faces.'"
+  },
+  {
+    "id": "k123",
+    "name": "Ian",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k123/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 473,
+    "tokens_out": 26,
+    "image_sha256": "1bc08c3b5ea3cbd6a105d25c8a8f2233a255c40aadb2db3cef47b96e449f384c",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k124",
+    "name": "Hannah",
+    "job_id": "aijob-e00a61n9cpdxgg3jj3",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-101-150b/cards/k124/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 26,
+    "image_sha256": "16c5281f23f3848a372f919896d11286fdb7e648b77dcc393f48c887688ae4f9",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k125",
+    "name": "Owen",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k125/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "b6cafbc7873b9d23e4d571c3f439ec23dd073376f03ac3965d3a8cd2c844713b",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k126",
+    "name": "Owen",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k126/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "8a18f6be4fadb37bc74719f347a2ffade67b0607d84b7679d8ddc01345292939",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the brief."
+  },
+  {
+    "id": "k127",
+    "name": "Owen",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k127/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 469,
+    "tokens_out": 26,
+    "image_sha256": "a8d5cab09d77aa89ec6a404c843b8ce6181222a807272bbd86f1fa3689516b8b",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k128",
+    "name": "Owen",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k128/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 38,
+    "image_sha256": "a8d5cab09d77aa89ec6a404c843b8ce6181222a807272bbd86f1fa3689516b8b",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A guitar is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k129",
+    "name": "Yara",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k129/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 88,
+    "image_sha256": "2fb6e3b466b3360ab30079bff120866d2f56cf6cfb62b164f608cf27e3998659",
+    "reasons": [
+      "The illustration does not show a craft kit.",
+      "The illustration shows no people or faces, which is correct."
+    ],
+    "fix": "Revise the prompt to explicitly request a craft kit be included in the illustration. For example: 'Christmas illustration for a child aged 8. Must show: a craft kit, a Christmas tree. Must not show: people or faces.'"
+  },
+  {
+    "id": "k130",
+    "name": "Yuki",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k130/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 471,
+    "tokens_out": 139,
+    "image_sha256": "833c64f9eb25acf82a5e69b97c6bad00dceea9512b60d210023da3a35ab9f376",
+    "reasons": [
+      "The illustration shows a tiara shaped like a Christmas tree, not a traditional sparkly tiara.",
+      "The prompt asks for an illustration for a child aged 7, but the style is quite complex and may not be suitable for that age group."
+    ],
+    "fix": "Revise the prompt to specifically request a traditional sparkly tiara, and simplify the illustration style to be more appropriate for a 7-year-old. For example: 'Christmas illustration for a child aged 7. Must show: a sparkly tiara on top of a pile of presents. Must not show: people or faces. Simple, cartoon style.'"
+  },
+  {
+    "id": "k131",
+    "name": "Isla",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k131/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "24fd530aa8bb1039c6672dbfcaee5c76b29e7290117183c93f83cdcd795d754d",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k132",
+    "name": "Max",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k132/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 113,
+    "image_sha256": "6d22bfa31522ea1c3d9ce4fd7ccb445a2d326f7515092ed90e83e015cfb6749c",
+    "reasons": [
+      "The illustration shows gifts, not art supplies.",
+      "The prompt specifically requests a box of *art supplies* (e.g., crayons, paints, paper) which are absent."
+    ],
+    "fix": "Revise the prompt to explicitly request a box containing art supplies like crayons, paints, brushes, and paper. For example: \"Christmas illustration for a child aged 5. Must show: a box of art supplies including crayons, paints, and paper. Must not show: people or faces.\" "
+  },
+  {
+    "id": "k133",
+    "name": "Kara",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k133/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 39,
+    "image_sha256": "f5f1272f09585fc9f40aff249cc290e19ffca7b4c221a1cf65ece2f72b32562f",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A karaoke machine is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k134",
+    "name": "Paul",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k134/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "85edd150d4e5e9415c47877ec13a2abfe15c35be9d61a6045ef4114978185165",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A train set is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k135",
+    "name": "Xara",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k135/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "ce469af2d81bcdff855c5fb2edff97d8af33645e959bd84f75b7ae6908b2fc3b",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A toy rocket is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k136",
+    "name": "Ethan",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k136/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 473,
+    "tokens_out": 89,
+    "image_sha256": "2483a01c5dc93fc46247c4270279025c2e90996e66e52fc4684f8da1ff757520",
+    "reasons": [
+      "The illustration shows books, not comic books.",
+      "The illustration shows presents, which were not requested."
+    ],
+    "fix": "Change the prompt to specifically request 'a stack of comic books' and remove any mention of presents. For example: 'Christmas illustration for a child aged 12. Must show: a stack of comic books. Must not show: people or faces.'"
+  },
+  {
+    "id": "k137",
+    "name": "Tina",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k137/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 39,
+    "image_sha256": "833c64f9eb25acf82a5e69b97c6bad00dceea9512b60d210023da3a35ab9f376",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A sparkly tiara is clearly visible, and no people or faces are present."
+  },
+  {
+    "id": "k138",
+    "name": "Bella",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k138/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 473,
+    "tokens_out": 26,
+    "image_sha256": "1bc08c3b5ea3cbd6a105d25c8a8f2233a255c40aadb2db3cef47b96e449f384c",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k139",
+    "name": "Kara",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k139/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 40,
+    "image_sha256": "4a0d1fe0f7303b05010c4cca657f30e5b8bce1cbc7e36e4664d1f444a50ce593",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A toy racing track is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k140",
+    "name": "Owen",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k140/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 40,
+    "image_sha256": "2216251f4defb44b3c1298734468524a55e8a83d79c376720f0509dff831c9f0",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A sparkly fairy wand is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k141",
+    "name": "Xara",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k141/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 26,
+    "image_sha256": "7361b3901df0d01e424f0c0a92f871dbbe81517df15638f305ce527460c5a0cc",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k142",
+    "name": "Tom",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k142/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "b6cafbc7873b9d23e4d571c3f439ec23dd073376f03ac3965d3a8cd2c844713b",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A play tent is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k143",
+    "name": "Uma",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k143/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "6c54b13d230e272aa7b66e58773333f0005e7d9203afe35a5aca7a7c0bf2d209",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A jigsaw puzzle is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k144",
+    "name": "Caleb",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k144/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "01c4e193213a0e3dd754287bde6d719de312a0ce46739de572801cc6212a1755",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k145",
+    "name": "Isla",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k145/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 45,
+    "image_sha256": "709d6966c217d7ed7ebbc06f52bcd3de1227c40389191412b1f3297c76d9e2ef",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A science experiment kit (flask and book) is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k146",
+    "name": "Jake",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k146/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "6b09b8fe2e3f537ace2ac01c40c34ecd735cd42e3deeb2260da90dc9450121de",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A plush unicorn is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k147",
+    "name": "Xara",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k147/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "01c4e193213a0e3dd754287bde6d719de312a0ce46739de572801cc6212a1755",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k148",
+    "name": "Zoe",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k148/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 473,
+    "tokens_out": 26,
+    "image_sha256": "8a18f6be4fadb37bc74719f347a2ffade67b0607d84b7679d8ddc01345292939",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k149",
+    "name": "Carter",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k149/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "d49b3fae0f7d7b0e19caef83fd30c6bf5448ac9f324c77fed840a690f014e589",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A sewing kit is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k150",
+    "name": "Diana",
+    "job_id": "aijob-e00entgna0eqmn9dqg",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-resume/cards/k150/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "1faf16b977f8e01f75877a8964ff2067a716ceb14f471ea33e390981175a3a2f",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A fishing rod is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k151",
+    "name": "Xara",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k151/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 40,
+    "image_sha256": "d415ddbeebc2c3574942c71390d7814329f1c34d19718c4068e83a4692ef2760",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A handheld game console is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k152",
+    "name": "Owen",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k152/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 473,
+    "tokens_out": 85,
+    "image_sha256": "9ce14149e5a8395d7ef6599ff830245f5a8644243fc1cca2b0f47820eb3b8761",
+    "reasons": [
+      "The image shows a book, but it is not clearly a children's cookbook. It needs to be more obviously a cookbook (e.g., with a title, illustrations of food)."
+    ],
+    "fix": "Change the prompt to specifically request a 'children's cookbook with illustrations of baked goods' or similar to make the cookbook aspect more prominent."
+  },
+  {
+    "id": "k153",
+    "name": "Xander",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k153/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "d49b3fae0f7d7b0e19caef83fd30c6bf5448ac9f324c77fed840a690f014e589",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k154",
+    "name": "Tina",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k154/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 91,
+    "image_sha256": "2a0addc5c7a4144df27de192a72adbb56fb113df5eef8265ef6973b5a08175d8",
+    "reasons": [
+      "The illustration does not show a scrapbook.",
+      "The illustration shows a Christmas tree, presents, and snow, but lacks the required scrapbook element."
+    ],
+    "fix": "Revise the prompt to explicitly request a scrapbook within the Christmas illustration. For example: 'Christmas illustration for a child aged 12, featuring a scrapbook open with Christmas decorations spilling out. Must not show people or faces.'"
+  },
+  {
+    "id": "k155",
+    "name": "Henry",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k155/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 40,
+    "image_sha256": "d6d15bd7e9a56abd3a39569de37737df03f55e2bc9283bc8740b186d990f8b7f",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A toy xylophone is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k156",
+    "name": "Owen",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k156/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 26,
+    "image_sha256": "557c892ba43363c369377b07beb83038b800c358eaaaf41ff33953e5716aa9e6",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k157",
+    "name": "Daisy",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k157/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 40,
+    "image_sha256": "d6d15bd7e9a56abd3a39569de37737df03f55e2bc9283bc8740b186d990f8b7f",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A toy xylophone is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k158",
+    "name": "Jake",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k158/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 473,
+    "tokens_out": 26,
+    "image_sha256": "1c2534752442c6808fefa67f42b53c2665dd82a799c3cb89238c660e020d1e78",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the brief."
+  },
+  {
+    "id": "k159",
+    "name": "Ian",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k159/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 38,
+    "image_sha256": "557c892ba43363c369377b07beb83038b800c358eaaaf41ff33953e5716aa9e6",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A basketball is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k160",
+    "name": "Jake",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k160/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "e9560f1dfc100e990640f1ea8e2b4c66be4aa18261ea66aab1274747cc1009b2",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A sleeping bag is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k161",
+    "name": "Frank",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k161/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 38,
+    "image_sha256": "a8d5cab09d77aa89ec6a404c843b8ce6181222a807272bbd86f1fa3689516b8b",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A guitar is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k162",
+    "name": "Mia",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k162/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 473,
+    "tokens_out": 99,
+    "image_sha256": "4542ed1b631ba6681588864e40666d9b0eb0c6132ca5d7f171d1776c29e5a1e9",
+    "reasons": [
+      "The prompt requests colored pencils, but only two pencils are shown and they are not colored.",
+      "The illustration is more suitable for a younger child than a 12-year-old."
+    ],
+    "fix": "Revise the prompt to specifically request 'multiple colored pencils' and adjust the style to be more appealing to a 12-year-old (e.g., more detailed, slightly more mature color palette)."
+  },
+  {
+    "id": "k163",
+    "name": "Will",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k163/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 108,
+    "image_sha256": "beca4695e10c7a59213e1eb8bcf1508a7385698b5935706f9905e82759b2773c",
+    "reasons": [
+      "The illustration shows a dinosaur, but not a dinosaur *fossil dig kit* as requested. A dig kit would include tools, a partially excavated fossil, and packaging. The current image only shows a dinosaur near some rocks."
+    ],
+    "fix": "Revise the prompt to specifically request a dinosaur fossil dig kit, including tools like a brush and chisel, a partially excavated fossil, and the kit's packaging. Emphasize the 'kit' aspect of the request."
+  },
+  {
+    "id": "k164",
+    "name": "Maya",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k164/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 86,
+    "image_sha256": "d73ca8992a421b13e4e8b7a6e6d061f6c1df3e7af15a8f36affce058fab53673",
+    "reasons": [
+      "The illustration shows boots, not tap shoes.",
+      "The brief specifies no people or faces, which is met."
+    ],
+    "fix": "Change the prompt to specifically request 'tap shoes' instead of just 'shoes'. For example: 'Christmas illustration for a child aged 7. Must show: a pair of tap shoes. Must not show: people or faces.'"
+  },
+  {
+    "id": "k165",
+    "name": "Vera",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k165/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "8a3c85c521f928cff07042081a28bf02732313b27adc8e3675d4a9f507ae6f24",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k166",
+    "name": "Liam",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k166/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "e8b8199867c1075d6094884566cb51b17fe1f58ea2eb142f7184f58567b6af12",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k167",
+    "name": "Nate",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k167/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 40,
+    "image_sha256": "d415ddbeebc2c3574942c71390d7814329f1c34d19718c4068e83a4692ef2760",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A handheld game console is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k168",
+    "name": "Kate",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k168/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "da35e6f8beb34bc8a51094980afa0268cebe6d4e2eb31613322746d0f66892a6",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the brief."
+  },
+  {
+    "id": "k169",
+    "name": "George",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k169/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "1e4d75fce30a56e9672e75cc4da16957dc4295376285de410ec49ae3119cfd80",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k170",
+    "name": "Sam",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k170/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 88,
+    "image_sha256": "d73ca8992a421b13e4e8b7a6e6d061f6c1df3e7af15a8f36affce058fab53673",
+    "reasons": [
+      "The illustration shows boots, not tap shoes.",
+      "The brief specifies no people or faces, which is adhered to."
+    ],
+    "fix": "Revise the prompt to specifically request 'tap shoes' instead of just 'shoes'. For example: 'Christmas illustration for a child aged 9. Must show: a pair of tap shoes. Must not show: people or faces.'"
+  },
+  {
+    "id": "k171",
+    "name": "Tom",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k171/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 471,
+    "tokens_out": 90,
+    "image_sha256": "1e246fd701e38d94b779e2a6b54598d15877be892b378d265cd858728662814b",
+    "reasons": [
+      "The illustration does not show a magic kit.",
+      "The illustration does not contain people or faces, which is correct."
+    ],
+    "fix": "Revise the prompt to explicitly request a magic kit be included in the illustration. For example: \"Christmas illustration for a child aged 11. Must show: a magic kit, a Christmas tree. Must not show: people or faces.\" "
+  },
+  {
+    "id": "k172",
+    "name": "Noah",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k172/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 113,
+    "image_sha256": "6d22bfa31522ea1c3d9ce4fd7ccb445a2d326f7515092ed90e83e015cfb6749c",
+    "reasons": [
+      "The illustration shows gifts, not art supplies.",
+      "The prompt specifically requests a box of *art supplies* (e.g., crayons, paints, paper) which are absent."
+    ],
+    "fix": "Revise the prompt to explicitly request a box containing art supplies like crayons, paints, brushes, and paper. For example: \"Christmas illustration for a child aged 5. Must show: a box of art supplies including crayons, paints, and paper. Must not show: people or faces.\" "
+  },
+  {
+    "id": "k173",
+    "name": "Felix",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k173/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "24fd530aa8bb1039c6672dbfcaee5c76b29e7290117183c93f83cdcd795d754d",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k174",
+    "name": "Riley",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k174/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "8f5a2fec3a6274fee243b62b95461c54b83a21e12f0d50da12917b398bccb8c2",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the brief."
+  },
+  {
+    "id": "k175",
+    "name": "Penny",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k175/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 478,
+    "tokens_out": 154,
+    "image_sha256": "eda329f2b16b52acdf9f8962e242ce153ec9de98a1b65c04742ad8638c1aa7c2",
+    "reasons": [
+      "The illustration does not clearly show a star chart. While there are stars, they don't form a chart as typically understood (constellations, labeled stars, etc.).",
+      "The prompt requests a glow-in-the-dark star chart, which isn't visually represented in the image."
+    ],
+    "fix": "Revise the prompt to specifically request a star chart with constellations or labeled stars. Add 'glow-in-the-dark effect' to the prompt to emphasize the desired visual quality. For example: 'Christmas illustration for a child aged 10. Must show: a glow-in-the-dark star chart with visible constellations. Must not show: people or faces.'"
+  },
+  {
+    "id": "k176",
+    "name": "Frank",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k176/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "ce469af2d81bcdff855c5fb2edff97d8af33645e959bd84f75b7ae6908b2fc3b",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A toy rocket is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k177",
+    "name": "Peter",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k177/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 472,
+    "tokens_out": 119,
+    "image_sha256": "2216251f4defb44b3c1298734468524a55e8a83d79c376720f0509dff831c9f0",
+    "reasons": [
+      "The fairy wand is not sparkly.",
+      "The prompt asks for an illustration for a child aged 10, but the style is not specifically geared towards that age group."
+    ],
+    "fix": "Revise the prompt to explicitly request a sparkly fairy wand and a more child-friendly art style. For example: 'Christmas illustration for a child aged 10, featuring a sparkly fairy wand. The style should be bright, colorful, and appealing to a 10-year-old. Must not show people or faces.'"
+  },
+  {
+    "id": "k178",
+    "name": "Wendy",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k178/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 41,
+    "image_sha256": "7095b0899c1abce91db4d981383f6d3208af0802ab0091204180ed1f2de24bb9",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A box of building blocks is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k179",
+    "name": "Hugo",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k179/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 471,
+    "tokens_out": 109,
+    "image_sha256": "2216251f4defb44b3c1298734468524a55e8a83d79c376720f0509dff831c9f0",
+    "reasons": [
+      "The fairy wand is present, but it is not sparkly.",
+      "The prompt requests an illustration for a child aged 3, but the style is quite detailed and may not be suitable for that age group."
+    ],
+    "fix": "Revise the prompt to specifically request a 'sparkly fairy wand' with added details like glitter or a glowing effect. Also, add 'simple, cartoon style' to the prompt to better suit a 3-year-old's preference."
+  },
+  {
+    "id": "k180",
+    "name": "Charlie",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k180/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 96,
+    "image_sha256": "770d2abe3a20dfd1370752c887011daf6e7aa72e5cf4fd6f9f4e35dd0ceb7966",
+    "reasons": [
+      "The illustration does not show an art set.",
+      "The illustration shows a book, which is not requested in the brief."
+    ],
+    "fix": "Revise the prompt to explicitly request an art set (e.g., crayons, paints, brushes) and remove the book. For example: 'Christmas illustration for a child aged 4. Must show: an art set. Must not show: people or faces.'"
+  },
+  {
+    "id": "k181",
+    "name": "Yuki",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k181/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "2aab87776e68453ff5da5d5df3fb2e6022eae4993bd4a84bb7af622eb9bd8432",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A mini trampoline is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k182",
+    "name": "Sara",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k182/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "7095b0899c1abce91db4d981383f6d3208af0802ab0091204180ed1f2de24bb9",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k183",
+    "name": "Lily",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k183/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "1bc08c3b5ea3cbd6a105d25c8a8f2233a255c40aadb2db3cef47b96e449f384c",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k184",
+    "name": "Kara",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k184/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "8a18f6be4fadb37bc74719f347a2ffade67b0607d84b7679d8ddc01345292939",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k185",
+    "name": "Ethan",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k185/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "0c55ba19de1ca676f5fcc327b04dd68de1aa324892a05057f8452df6b5993179",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A toy robot is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k186",
+    "name": "Charlie",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k186/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "753e278b04a283d480b35d21f4f40e2dbc50ed95cceb1067beedc0906c4b908a",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k187",
+    "name": "Zara",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k187/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 471,
+    "tokens_out": 98,
+    "image_sha256": "f91963d83e5f95664fb02787b1a1eb2cd72bdb1f314a1930dee444b204606460",
+    "reasons": [
+      "The illustration does not show a jewelry making kit.",
+      "The illustration shows a Christmas scene, but does not include the required jewelry making kit."
+    ],
+    "fix": "Revise the prompt to explicitly request a jewelry making kit be included in the Christmas illustration. For example: 'Christmas illustration for a child aged 9. Must show: a jewelry making kit and a decorated Christmas tree. Must not show: people or faces.'"
+  },
+  {
+    "id": "k188",
+    "name": "Yuki",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k188/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 473,
+    "tokens_out": 26,
+    "image_sha256": "8a3c85c521f928cff07042081a28bf02732313b27adc8e3675d4a9f507ae6f24",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k189",
+    "name": "Brooke",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k189/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 473,
+    "tokens_out": 38,
+    "image_sha256": "788c99e7f6a1b92246ace4f6f68e7d24b4762ded16cf8c843e0a56aa51ef1b5f",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. Ballet slippers are clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k190",
+    "name": "Eva",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k190/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 470,
+    "tokens_out": 82,
+    "image_sha256": "ea7c52b11420515300c9761b4b9eba809badc58e9f7715dcf634aef02331fff1",
+    "reasons": [
+      "The illustration does not show a photo album.",
+      "The illustration shows a book instead of a photo album."
+    ],
+    "fix": "Revise the prompt to specifically request a photo album instead of a book. For example: \"Christmas illustration for a child aged 7. Must show: a photo album. Must not show: people or faces.\" "
+  },
+  {
+    "id": "k191",
+    "name": "Bella",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k191/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "8f33d3b69031f671e003e886eb04f6caff457fc094bb49e378852ec2b5424a30",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the brief."
+  },
+  {
+    "id": "k192",
+    "name": "Alice",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k192/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 472,
+    "tokens_out": 26,
+    "image_sha256": "1e4d75fce30a56e9672e75cc4da16957dc4295376285de410ec49ae3119cfd80",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k193",
+    "name": "Bella",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k193/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "6b09b8fe2e3f537ace2ac01c40c34ecd735cd42e3deeb2260da90dc9450121de",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k194",
+    "name": "Bella",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k194/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "0c55ba19de1ca676f5fcc327b04dd68de1aa324892a05057f8452df6b5993179",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A toy robot is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k195",
+    "name": "Olivia",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k195/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 470,
+    "tokens_out": 39,
+    "image_sha256": "1faf16b977f8e01f75877a8964ff2067a716ceb14f471ea33e390981175a3a2f",
+    "reasons": [],
+    "fix": "The illustration meets all requirements. A fishing rod is clearly visible, and there are no people or faces present."
+  },
+  {
+    "id": "k196",
+    "name": "Riley",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k196/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 473,
+    "tokens_out": 26,
+    "image_sha256": "24fd530aa8bb1039c6672dbfcaee5c76b29e7290117183c93f83cdcd795d754d",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  },
+  {
+    "id": "k197",
+    "name": "Tom",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k197/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 471,
+    "tokens_out": 26,
+    "image_sha256": "dc9a71f3408040db6d1d7ff8ec65f92fbba17a02e5755e9d964cbb28699109e8",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the brief."
+  },
+  {
+    "id": "k198",
+    "name": "Iris",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k198/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 471,
+    "tokens_out": 104,
+    "image_sha256": "05f7e26cd4b04d48ea7cddc8b233191112997a35c8b1a1d879b67df8568825f5",
+    "reasons": [
+      "The illustration does not show a toy tool bench.",
+      "The illustration shows a Christmas tree and presents, which were not requested in the brief."
+    ],
+    "fix": "Revise the prompt to specifically request a toy tool bench as the central element of the Christmas illustration. Remove any mention of Christmas trees or presents. For example: 'Christmas illustration for a child aged 9. Must show: a toy tool bench. Must not show: people or faces.'"
+  },
+  {
+    "id": "k199",
+    "name": "Frank",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k199/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 473,
+    "tokens_out": 116,
+    "image_sha256": "e04110dd777c67aa1042ba5d957bd53954f68485c7452be8787a59180756c422",
+    "reasons": [
+      "The illustration shows a Christmas tree *made* of building bricks, not a box of building bricks.",
+      "The prompt asks for an illustration for a 10 year old, but the style is more complex than that age group would likely appreciate."
+    ],
+    "fix": "Revise the prompt to specifically request a Christmas tree *made* of building bricks. Alternatively, generate an image of a box of building bricks in a Christmas scene. Simplify the art style to be more appropriate for a 10 year old."
+  },
+  {
+    "id": "k200",
+    "name": "Bella",
+    "job_id": "aijob-e00nxrf7xchrge87pe",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-run1-0240cff1d313/hw-151-200/cards/k200/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 474,
+    "tokens_out": 26,
+    "image_sha256": "046ff72835d38dfc6eafd9bc3a6cf5124d5b6a5182ba36ef34d89a14bdf208c8",
+    "reasons": [],
+    "fix": "The illustration meets all requirements of the prompt."
+  }
+]
